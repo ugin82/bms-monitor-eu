@@ -1,0 +1,521 @@
+Session connected 888
+monitor_data_callback type =34
+MCU IGN status[1]
+MCU acc status[1]
+subscribe can id :514
+subscribe can id :304
+subscribe can id :584
+subscribe can id :574
+subscribe can id :594
+monitor_data_callback type =20
+CAN[304] channel[1] data:
+6C C6 A0 59 14 48 0B 00 time 1795947474 ,canCount = 0
+
+monitor_data_callback type =20
+CAN[584] channel[1] data:
+02 68 CC 9C 41 53 66 0C 
+monitor_data_callback type =20
+CAN[594] channel[1] data:
+0E F2 6F FE DD BF FA 07 
+monitor_data_callback type =20
+CAN[304] channel[1] data:
+6C C6 A0 59 14 48 0B 00 
+monitor_data_callback type =20
+CAN[584] channel[1] data:
+00 69 C8 AC 61 93 86 0C 
+monitor_data_callback type =20
+CAN[594] channel[1] data:
+0F F3 0F FF D1 BF FA 07 
+monitor_data_callback type =20
+CAN[304] channel[1] data:
+6C C6 A0 59 14 48 0B 00 
+monitor_data_callback type =20
+CAN[514] channel[1] data:
+29 DF 8E EA 3F 64 BE 00 
+monitor_data_callback type =20
+CAN[574] channel[1] data:
+FF E4 03 28 0A 00 D8 00 
+monitor_data_callback type =20
+CAN[584] channel[1] data:
+01 6A D0 A8 51 93 E6 0C 
+monitor_data_callback type =20
+CAN[594] channel[1] data:
+10 F8 EF FE DD 3F FC 07 time 1795947475 ,canCount = 10
+
+monitor_data_callback type =20
+CAN[304] channel[1] data:
+6C C6 A0 59 14 48 0B 00 
+monitor_data_callback type =20
+CAN[584] channel[1] data:
+02 68 CC 9C 41 53 66 0C 
+monitor_data_callback type =20
+CAN[594] channel[1] data:
+11 F7 2F FF D5 BF FA 07 
+monitor_data_callback type =20
+CAN[304] channel[1] data:
+6C C6 A0 59 14 48 0B 00 
+monitor_data_callback type =20
+CAN[584] channel[1] data:
+00 69 C8 AC 61 93 86 0C 
+monitor_data_callback type =20
+CAN[594] channel[1] data:
+12 F9 4F FF E5 3F FA 07 
+monitor_data_callback type =20
+CAN[304] channel[1] data:
+6C C6 A0 59 14 48 0B 00 
+monitor_data_callback type =20
+CAN[584] channel[1] data:
+01 6A D0 A8 51 93 E6 0C 
+monitor_data_callback type =20
+CAN[594] channel[1] data:
+13 F7 8F FE DD 3F FC 07 
+monitor_data_callback type =20
+CAN[304] channel[1] data:
+6C C6 A0 59 14 48 0B 00 time 1795947475 ,canCount = 20
+
+monitor_data_callback type =20
+CAN[584] channel[1] data:
+02 68 CC 9C 41 53 66 0C 
+monitor_data_callback type =20
+CAN[594] channel[1] data:
+14 F3 CF FE D1 BF FA 07 
+monitor_data_callback type =20
+CAN[304] channel[1] data:
+6C C6 A0 59 14 48 0B 00 
+monitor_data_callback type =20
+CAN[584] channel[1] data:
+00 69 C8 AC 61 93 86 0C 
+monitor_data_callback type =20
+CAN[594] channel[1] data:
+15 F4 AF FE D5 3F FC 07 
+monitor_data_callback type =20
+CAN[304] channel[1] data:
+6C C6 A0 59 14 48 0B 00 
+monitor_data_callback type =20
+CAN[584] channel[1] data:
+01 6A D0 A8 51 93 E6 0C 
+monitor_data_callback type =20
+CAN[594] channel[1] data:
+16 F7 0F FF CD 3F FC 07 
+monitor_data_callback type =34
+MCU IGN status[1]
+MCU acc status[1]
+monitor_data_callback type =20
+CAN[304] channel[1] data:
+6C C6 A0 59 14 48 0B 00 
+monitor_data_callback type =20
+CAN[584] channel[1] data:
+02 68 CC 9C 41 53 66 0C time 1795947475 ,canCount = 30
+
+monitor_data_callback type =20
+CAN[594] channel[1] data:
+17 F7 AF FE DD 3F FA 07 
+monitor_data_callback type =20
+CAN[304] channel[1] data:
+6C C6 A0 59 14 48 0B 00 
+monitor_data_callback type =20
+CAN[584] channel[1] data:
+00 69 C8 AC 61 93 86 0C 
+monitor_data_callback type =20
+CAN[594] channel[1] data:
+00 F8 2F FF E1 3F FC 07 
+monitor_data_callback type =20
+CAN[304] channel[1] data:
+6C C6 A0 59 14 48 0B 00 
+monitor_data_callback type =20
+CAN[584] channel[1] data:
+01 6A D0 A8 51 93 E6 0C 
+monitor_data_callback type =20
+CAN[594] channel[1] data:
+01 F8 0F FF E9 BF FC 07 
+monitor_data_callback type =20
+CAN[304] channel[1] data:
+6C C6 A0 59 04 48 0B 00 
+monitor_data_callback type =20
+CAN[514] channel[1] data:
+29 DF 8E EA 3F 64 BE 00 
+monitor_data_callback type =20
+CAN[574] channel[1] data:
+FF E4 03 28 0A 00 D8 00 time 1795947476 ,canCount = 40
+
+monitor_data_callback type =20
+CAN[584] channel[1] data:
+02 68 CC 9C 41 53 66 0C 
+monitor_data_callback type =20
+CAN[594] channel[1] data:
+02 F8 4F FF E9 3F FD 07 
+monitor_data_callback type =20
+CAN[304] channel[1] data:
+6C C6 A0 59 14 48 0B 00 
+monitor_data_callback type =20
+CAN[584] channel[1] data:
+00 69 C8 AC 61 93 86 0C 
+monitor_data_callback type =20
+CAN[594] channel[1] data:
+03 F9 CF FE D9 3F FB 07 
+monitor_data_callback type =20
+CAN[304] channel[1] data:
+6C C6 A0 59 14 48 0B 00 
+monitor_data_callback type =20
+CAN[584] channel[1] data:
+01 6A D0 A8 51 93 E6 0C 
+monitor_data_callback type =20
+CAN[594] channel[1] data:
+04 E6 AF FC A9 BF F4 07 
+monitor_data_callback type =20
+CAN[304] channel[1] data:
+6C C6 A0 59 14 48 0B 00 
+monitor_data_callback type =20
+CAN[584] channel[1] data:
+02 68 CC 9C 41 53 66 0C time 1795947476 ,canCount = 50
+
+monitor_data_callback type =20
+CAN[594] channel[1] data:
+05 ED CF FD B9 3F F9 07 
+monitor_data_callback type =20
+CAN[304] channel[1] data:
+6C C6 A0 59 14 48 0B 00 
+monitor_data_callback type =20
+CAN[584] channel[1] data:
+00 69 C8 AC 61 93 86 0C 
+monitor_data_callback type =20
+CAN[594] channel[1] data:
+06 EE 6F FE C5 3F FA 07 
+monitor_data_callback type =20
+CAN[304] channel[1] data:
+6C C6 A0 59 14 48 0B 00 
+monitor_data_callback type =20
+CAN[584] channel[1] data:
+01 6A D0 A8 51 93 E6 0C 
+monitor_data_callback type =20
+CAN[594] channel[1] data:
+07 F5 CF FE E1 BF F9 07 
+monitor_data_callback type =20
+CAN[304] channel[1] data:
+6C C6 A0 59 14 48 0B 00 
+monitor_data_callback type =20
+CAN[584] channel[1] data:
+02 68 CC 9C 41 53 66 0C 
+monitor_data_callback type =20
+CAN[594] channel[1] data:
+08 F5 CF FE D5 3F FA 07 time 1795947476 ,canCount = 60
+
+monitor_data_callback type =34
+MCU IGN status[1]
+MCU acc status[1]
+monitor_data_callback type =20
+CAN[304] channel[1] data:
+6C C6 A0 59 14 48 0B 00 
+monitor_data_callback type =20
+CAN[584] channel[1] data:
+00 69 C8 AC 61 93 86 0C 
+monitor_data_callback type =20
+CAN[594] channel[1] data:
+09 F8 CF FE DD BF FC 07 
+monitor_data_callback type =20
+CAN[304] channel[1] data:
+6C C6 A0 59 14 48 0B 00 
+monitor_data_callback type =20
+CAN[584] channel[1] data:
+01 6A D0 A8 51 93 E6 0C 
+monitor_data_callback type =20
+CAN[594] channel[1] data:
+0A F9 CF FE ED BF FD 07 
+monitor_data_callback type =20
+CAN[304] channel[1] data:
+6C C6 A0 59 14 48 0B 00 
+monitor_data_callback type =20
+CAN[584] channel[1] data:
+02 68 CC 9C 41 53 66 0C 
+monitor_data_callback type =20
+CAN[594] channel[1] data:
+0B FC 0F FF DD BF FC 07 
+monitor_data_callback type =20
+CAN[304] channel[1] data:
+6C C6 A0 59 14 48 0B 00 time 1795947477 ,canCount = 70
+
+monitor_data_callback type =20
+CAN[514] channel[1] data:
+29 DF 8E EA 3F 64 BE 00 
+monitor_data_callback type =20
+CAN[574] channel[1] data:
+FF E4 03 28 0A 00 D8 00 
+monitor_data_callback type =20
+CAN[584] channel[1] data:
+00 69 C8 AC 61 93 86 0C 
+monitor_data_callback type =20
+CAN[594] channel[1] data:
+0C EE CF FD B5 BF F7 07 
+monitor_data_callback type =20
+CAN[304] channel[1] data:
+6C C6 A0 59 04 48 0B 00 
+monitor_data_callback type =20
+CAN[584] channel[1] data:
+01 6A D0 A8 51 93 E6 0C 
+monitor_data_callback type =20
+CAN[594] channel[1] data:
+0D EF 2F FE C9 BF F9 07 
+monitor_data_callback type =20
+CAN[304] channel[1] data:
+6C C6 A0 59 14 48 0B 00 
+monitor_data_callback type =20
+CAN[584] channel[1] data:
+02 68 CC 9C 41 53 66 0C 
+monitor_data_callback type =20
+CAN[594] channel[1] data:
+0E F3 6F FE DD BF FA 07 time 1795947477 ,canCount = 80
+
+monitor_data_callback type =20
+CAN[304] channel[1] data:
+6C C6 A0 59 14 48 0B 00 
+monitor_data_callback type =20
+CAN[584] channel[1] data:
+00 69 C8 AC 61 93 86 0C 
+monitor_data_callback type =20
+CAN[594] channel[1] data:
+0F F3 EF FE CD 3F FA 07 
+monitor_data_callback type =20
+CAN[304] channel[1] data:
+6C C6 A0 59 14 48 0B 00 
+monitor_data_callback type =20
+CAN[584] channel[1] data:
+01 6A D0 A8 51 93 E6 0C 
+monitor_data_callback type =20
+CAN[594] channel[1] data:
+10 F8 EF FE E1 3F FC 07 
+monitor_data_callback type =20
+CAN[304] channel[1] data:
+6C C6 A0 59 14 48 0B 00 
+monitor_data_callback type =20
+CAN[584] channel[1] data:
+02 68 CC 9C 41 53 66 0C 
+monitor_data_callback type =20
+CAN[594] channel[1] data:
+11 F7 2F FF D5 3F FA 07 
+monitor_data_callback type =20
+CAN[304] channel[1] data:
+6C C6 A0 59 14 48 0B 00 time 1795947477 ,canCount = 90
+
+monitor_data_callback type =20
+CAN[584] channel[1] data:
+00 69 C8 AC 61 93 86 0C 
+monitor_data_callback type =20
+CAN[594] channel[1] data:
+12 FB 6F FF E9 BF FA 07 
+monitor_data_callback type =34
+MCU IGN status[1]
+MCU acc status[1]
+monitor_data_callback type =20
+CAN[304] channel[1] data:
+6C C6 A0 59 14 48 0B 00 
+monitor_data_callback type =20
+CAN[584] channel[1] data:
+01 6A D0 A8 51 93 E6 0C 
+monitor_data_callback type =20
+CAN[594] channel[1] data:
+13 F8 AF FE E1 3F FC 07 
+monitor_data_callback type =20
+CAN[304] channel[1] data:
+6C C6 A0 59 14 48 0B 00 
+monitor_data_callback type =20
+CAN[584] channel[1] data:
+02 68 CC 9C 41 53 66 0C 
+monitor_data_callback type =20
+CAN[594] channel[1] data:
+14 F2 AF FE CD 3F FA 07 
+monitor_data_callback type =20
+CAN[304] channel[1] data:
+6C C6 A0 59 14 48 0B 00 
+monitor_data_callback type =20
+CAN[584] channel[1] data:
+00 69 C8 AC 61 93 86 0C time 1795947477 ,canCount = 100
+
+monitor_data_callback type =20
+CAN[594] channel[1] data:
+15 F7 0F FF E1 3F FD 07 
+monitor_data_callback type =20
+CAN[304] channel[1] data:
+6C C6 A0 59 14 48 0B 00 
+monitor_data_callback type =20
+CAN[514] channel[1] data:
+29 DF 8E EA 3F 64 BE 00 
+monitor_data_callback type =20
+CAN[574] channel[1] data:
+FF E4 03 28 0A 00 D8 00 
+monitor_data_callback type =20
+CAN[584] channel[1] data:
+01 6A D0 A8 51 93 E6 0C 
+monitor_data_callback type =20
+CAN[594] channel[1] data:
+16 FA 6F FF D5 3F FD 07 
+monitor_data_callback type =20
+CAN[304] channel[1] data:
+6C C6 A0 59 14 48 0B 00 
+monitor_data_callback type =20
+CAN[584] channel[1] data:
+02 68 CC 9C 41 53 66 0C 
+monitor_data_callback type =20
+CAN[594] channel[1] data:
+17 F8 EF FE E1 3F FB 07 
+monitor_data_callback type =20
+CAN[304] channel[1] data:
+6C C6 A0 59 14 48 0B 00 time 1795947478 ,canCount = 110
+
+monitor_data_callback type =20
+CAN[584] channel[1] data:
+00 69 C8 AC 61 93 86 0C 
+monitor_data_callback type =20
+CAN[594] channel[1] data:
+00 F8 0F FF E1 3F FB 07 
+monitor_data_callback type =20
+CAN[304] channel[1] data:
+6C C6 A0 59 14 48 0B 00 
+monitor_data_callback type =20
+CAN[584] channel[1] data:
+01 6A D0 A8 51 93 E6 0C 
+monitor_data_callback type =20
+CAN[594] channel[1] data:
+01 F6 CF FE E1 BF FB 07 
+monitor_data_callback type =20
+CAN[304] channel[1] data:
+6C C6 A0 59 14 48 0B 00 
+monitor_data_callback type =20
+CAN[584] channel[1] data:
+02 68 CC 9C 41 53 66 0C 
+monitor_data_callback type =20
+CAN[594] channel[1] data:
+02 F6 2F FF E1 3F FC 07 
+monitor_data_callback type =20
+CAN[304] channel[1] data:
+6C C6 A0 59 14 48 0B 00 
+monitor_data_callback type =20
+CAN[584] channel[1] data:
+00 69 C8 AC 61 93 86 0C time 1795947478 ,canCount = 120
+
+monitor_data_callback type =20
+CAN[594] channel[1] data:
+03 F8 CF FE D5 3F FB 07 
+monitor_data_callback type =20
+CAN[304] channel[1] data:
+6C C6 A0 59 04 48 0B 00 
+monitor_data_callback type =20
+CAN[584] channel[1] data:
+01 6A D0 A8 51 93 E6 0C 
+monitor_data_callback type =20
+CAN[594] channel[1] data:
+04 E7 AF FC A9 3F F5 07 
+monitor_data_callback type =34
+MCU IGN status[1]
+MCU acc status[1]
+monitor_data_callback type =20
+CAN[304] channel[1] data:
+6C C6 A0 59 14 48 0B 00 
+monitor_data_callback type =20
+CAN[584] channel[1] data:
+02 68 CC 9C 41 53 66 0C 
+monitor_data_callback type =20
+CAN[594] channel[1] data:
+05 ED CF FD B9 BF F9 07 
+monitor_data_callback type =20
+CAN[304] channel[1] data:
+6C C6 A0 59 14 48 0B 00 
+monitor_data_callback type =20
+CAN[584] channel[1] data:
+00 69 C8 AC 61 93 86 0C 
+monitor_data_callback type =20
+CAN[594] channel[1] data:
+06 F0 6F FE C9 BF FA 07 time 1795947478 ,canCount = 130
+
+monitor_data_callback type =20
+CAN[304] channel[1] data:
+6C C6 A0 59 14 48 0B 00 
+monitor_data_callback type =20
+CAN[584] channel[1] data:
+01 6A D0 A8 51 93 E6 0C 
+monitor_data_callback type =20
+CAN[594] channel[1] data:
+07 F6 EF FE E5 3F FA 07 
+monitor_data_callback type =20
+CAN[304] channel[1] data:
+6C C6 A0 59 14 48 0B 00 
+monitor_data_callback type =20
+CAN[514] channel[1] data:
+29 DF 8E EA 3F 64 BE 00 
+monitor_data_callback type =20
+CAN[574] channel[1] data:
+FF E4 03 28 0A 00 D8 00 
+monitor_data_callback type =20
+CAN[584] channel[1] data:
+02 68 CC 9C 41 53 66 0C 
+monitor_data_callback type =20
+CAN[594] channel[1] data:
+08 F6 EF FE DD BF FA 07 
+monitor_data_callback type =20
+CAN[304] channel[1] data:
+6C C6 A0 59 14 48 0B 00 
+monitor_data_callback type =20
+CAN[584] channel[1] data:
+00 69 C8 AC 61 93 86 0C time 1795947479 ,canCount = 140
+
+monitor_data_callback type =20
+CAN[594] channel[1] data:
+09 F8 CF FE DD BF FC 07 
+monitor_data_callback type =20
+CAN[304] channel[1] data:
+6C C6 A0 59 14 48 0B 00 
+monitor_data_callback type =20
+CAN[584] channel[1] data:
+01 6A D0 A8 51 93 E6 0C 
+monitor_data_callback type =20
+CAN[594] channel[1] data:
+0A F9 CF FE ED BF FD 07 
+monitor_data_callback type =20
+CAN[304] channel[1] data:
+6C C6 A0 59 14 48 0B 00 
+monitor_data_callback type =20
+CAN[584] channel[1] data:
+02 68 CC 9C 41 53 66 0C 
+monitor_data_callback type =20
+CAN[594] channel[1] data:
+0B FA EF FE D5 3F FC 07 
+monitor_data_callback type =20
+CAN[304] channel[1] data:
+6C C6 A0 59 14 48 0B 00 
+monitor_data_callback type =20
+CAN[584] channel[1] data:
+00 69 C8 AC 61 93 86 0C 
+monitor_data_callback type =20
+CAN[594] channel[1] data:
+0C EC AF FD B1 3F F7 07 time 1795947479 ,canCount = 150
+
+monitor_data_callback type =20
+CAN[304] channel[1] data:
+6C C6 A0 59 14 48 0B 00 
+monitor_data_callback type =20
+CAN[584] channel[1] data:
+01 6A D0 A8 51 93 E6 0C 
+monitor_data_callback type =20
+CAN[594] channel[1] data:
+0D EE 2F FE C5 BF F9 07 
+monitor_data_callback type =20
+CAN[304] channel[1] data:
+6C C6 A0 59 14 48 0B 00 
+monitor_data_callback type =20
+CAN[584] channel[1] data:
+02 68 CC 9C 41 53 66 0C 
+monitor_data_callback type =20
+CAN[594] channel[1] data:
+0E F1 4F FE D9 3F FA 07 
+monitor_data_callback type =34
+MCU IGN status[1]
+MCU acc status[1]
+monitor_data_callback type =20
+CAN[304] channel[1] data:
+6C C6 A0 59 04 48 0B 00 
+monitor_data_callback type =20
+CAN[584] channel[1] data:
+00 69 C8 AC 61 93 86 0C 
+monitor_data_callback type =20
+CAN[594] channel[1] data:
+0F F3 EF FE CD BF FA 07 
+Exit...
